@@ -15,7 +15,6 @@ import {
   Phone,
   ClipboardList,
   CheckCircle2,
-  Send,
   MessageSquareText,
   Loader2,
 } from "lucide-react";
@@ -234,105 +233,31 @@ export default function VenderOasisLanding() {
         </div>
       </header>
 
-      {/* 2. CALM ARCHITECTURAL HERO SECTION */}
-      <main className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-16 sm:py-12 w-full space-y-16 sm:space-y-20">
-        <section className="rounded-[32px] bg-[#FAF8F4] border border-[#C8AA76]/35 shadow-[0_20px_50px_-18px_rgba(43,53,39,0.1)] p-6 sm:p-10 lg:p-12">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
-            {/* Right Column: Serene Typography & Harmonious WhatsApp CTAs */}
-            <div className="lg:col-span-7 space-y-6 text-right">
-              <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#EFECE4] border border-[#C8AA76]/40 text-[#5C6B50] text-xs sm:text-sm font-bold">
-                <Sparkles className="w-4 h-4 text-[#B6955E]" />
-                <span>تجربة ضيافة متكاملة • طعم مميز وأجواء راقية</span>
-              </div>
+      <main className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-16 sm:py-10 w-full space-y-14 sm:space-y-18">
+        {/* 2. TOP HERO: WELCOME + DIRECT WHATSAPP + GOOGLE SHEETS ORDER FORM right at the start */}
+        <section className="rounded-[32px] bg-[#FAF8F4] border border-[#C8AA76]/40 shadow-[0_22px_55px_-18px_rgba(43,53,39,0.12)] overflow-hidden">
+          <div className="grid grid-cols-1 lg:grid-cols-12">
+            {/* Right Column: Welcome + Direct WhatsApp Buttons */}
+            <div className="lg:col-span-6 p-6 sm:p-10 flex flex-col justify-between space-y-6 text-right border-b lg:border-b-0 lg:border-l border-[#C8AA76]/25">
+              <div className="space-y-5">
+                <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#EFECE4] border border-[#C8AA76]/40 text-[#5C6B50] text-xs sm:text-sm font-bold">
+                  <Sparkles className="w-4 h-4 text-[#B6955E]" />
+                  <span>تجربة ضيافة متكاملة • طعم مميز وأجواء راقية</span>
+                </div>
 
-              <h1 className="text-3xl sm:text-4xl lg:text-[44px] font-extrabold text-[#2B3527] leading-[1.35]">
-                مرحبًا بكم في{" "}
-                <span className="text-[#5C6B50]">مطعم واحة فندر</span>
-              </h1>
+                <h1 className="text-3xl sm:text-4xl font-extrabold text-[#2B3527] leading-[1.35]">
+                  مرحبًا بكم في{" "}
+                  <span className="text-[#5C6B50]">مطعم واحة فندر</span>
+                </h1>
 
-              <p className="text-base sm:text-lg text-[#3D4838] leading-[1.85] font-bold max-w-2xl">
-                وجهتكم لتجربة ضيافة متكاملة تجمع بين الطعم المميز والأجواء
-                الراقية. نقدم بوفيهات واحتفالات مجهزة حسب الطلب، مع إفطار صباحي
-                يومي، وخلال رمضان بوفيه إفطار يومي بأجواء رمضانية مميزة.
-              </p>
+                <p className="text-base sm:text-lg text-[#3D4838] leading-[1.85] font-bold">
+                  وجهتكم لتجربة ضيافة متكاملة تجمع بين الطعم المميز والأجواء
+                  الراقية. نقدم بوفيهات واحتفالات مجهزة حسب الطلب، مع إفطار صباحي
+                  يومي، وخلال رمضان بوفيه إفطار يومي بأجواء رمضانية مميزة.
+                </p>
 
-              {/* Soft Brand Highlight Strip */}
-              <div className="inline-block bg-[#EFEAE0] border-r-4 border-[#1B9A4B] px-4 py-2.5 rounded-l-xl text-xs sm:text-sm font-extrabold text-[#2B3527]">
-                اطلب مباشرة عبر الواتساب أو سجّل بياناتك في القائمة أدناه:
-              </div>
-
-              {/* Dual Unified WhatsApp Green Buttons with Clear White Typography & Crisp WhatsApp Icon */}
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-1">
-                {/* Button 1: Restaurant WhatsApp */}
-                <a
-                  href={getWhatsAppUrl(
-                    WA_RESTAURANT,
-                    "مرحباً مطعم واحة فندر، أرغب في الطلب / الحجز من المطعم."
-                  )}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn-whatsapp group rounded-2xl p-4 flex items-center justify-between text-white"
-                >
-                  <div className="flex items-center gap-3.5">
-                    <div className="w-12 h-12 rounded-xl bg-white/20 flex items-center justify-center shrink-0">
-                      <WhatsAppIcon className="w-7 h-7 text-white" />
-                    </div>
-                    <div className="text-right">
-                      <span className="block text-xs text-white font-bold">
-                        طلبات المطعم والإفطار
-                      </span>
-                      <span className="block text-base sm:text-lg font-extrabold text-white">
-                        واتساب المطعم
-                      </span>
-                      <span
-                        dir="ltr"
-                        className="block text-xs sm:text-sm font-bold text-white mt-0.5"
-                      >
-                        +966 057 077 6673
-                      </span>
-                    </div>
-                  </div>
-                  <ArrowUpLeft className="w-5 h-5 text-white group-hover:-translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
-                </a>
-
-                {/* Button 2: Celebrations & Hall WhatsApp (Same Unified WhatsApp Green & White Text) */}
-                <a
-                  href={getWhatsAppUrl(
-                    WA_EVENTS,
-                    "مرحباً واحة فندر، أرغب في الاستفسار عن البوفيهات وقاعة الاحتفالات."
-                  )}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn-whatsapp group rounded-2xl p-4 flex items-center justify-between text-white"
-                >
-                  <div className="flex items-center gap-3.5">
-                    <div className="w-12 h-12 rounded-xl bg-white/20 flex items-center justify-center shrink-0">
-                      <WhatsAppIcon className="w-7 h-7 text-white" />
-                    </div>
-                    <div className="text-right">
-                      <span className="block text-xs text-white font-bold">
-                        للبوفيهات والمناسبات
-                      </span>
-                      <span className="block text-base sm:text-lg font-extrabold text-white">
-                        واتساب الاحتفالات والقاعة
-                      </span>
-                      <span
-                        dir="ltr"
-                        className="block text-xs sm:text-sm font-bold text-white mt-0.5"
-                      >
-                        +966 057 044 8580
-                      </span>
-                    </div>
-                  </div>
-                  <ArrowUpLeft className="w-5 h-5 text-white group-hover:-translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
-                </a>
-              </div>
-            </div>
-
-            {/* Left Column: Arched Hospitality Visual Frame */}
-            <div className="lg:col-span-5">
-              <div className="relative rounded-[28px] overflow-hidden bg-[#7D8C6D] p-3 sm:p-4 shadow-lg border border-[#C8AA76]/40">
-                <div className="relative h-72 sm:h-80 lg:h-[360px] rounded-[20px] overflow-hidden">
+                {/* Preview Image Strip inside Welcome */}
+                <div className="relative h-44 sm:h-48 rounded-2xl overflow-hidden border border-[#C8AA76]/35 shadow-sm">
                   <img
                     src="images/hero-buffet.png"
                     alt="ضيافة مطعم واحة فندر"
@@ -340,10 +265,10 @@ export default function VenderOasisLanding() {
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#242D20]/85 via-transparent to-transparent flex items-end justify-between p-4">
                     <div>
-                      <p className="text-white font-extrabold text-sm sm:text-base">
+                      <p className="text-white font-extrabold text-sm">
                         بوفيهات وضيافة واحة فندر
                       </p>
-                      <p className="text-white text-xs font-bold">
+                      <p className="text-white/90 text-xs font-bold">
                         إفطار صباحي • بوفيه رمضان • احتفالات
                       </p>
                     </div>
@@ -353,18 +278,259 @@ export default function VenderOasisLanding() {
                   </div>
                 </div>
               </div>
+
+              {/* Direct WhatsApp Buttons */}
+              <div className="space-y-3 pt-2">
+                <span className="block text-xs sm:text-sm font-extrabold text-[#2B3527]">
+                  أو تواصل معنا مباشرة عبر الواتساب:
+                </span>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                  {/* Button 1: Restaurant WhatsApp */}
+                  <a
+                    href={getWhatsAppUrl(
+                      WA_RESTAURANT,
+                      "مرحباً مطعم واحة فندر، أرغب في الطلب / الحجز من المطعم."
+                    )}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn-whatsapp group rounded-2xl p-3.5 flex items-center justify-between text-white"
+                  >
+                    <div className="flex items-center gap-3">
+                      <div className="w-10 h-10 rounded-xl bg-white/20 flex items-center justify-center shrink-0">
+                        <WhatsAppIcon className="w-6 h-6 text-white" />
+                      </div>
+                      <div className="text-right">
+                        <span className="block text-[11px] text-white font-bold">
+                          طلبات المطعم والإفطار
+                        </span>
+                        <span className="block text-sm sm:text-base font-extrabold text-white">
+                          واتساب المطعم
+                        </span>
+                        <span
+                          dir="ltr"
+                          className="block text-xs font-bold text-white mt-0.5"
+                        >
+                          +966 057 077 6673
+                        </span>
+                      </div>
+                    </div>
+                    <ArrowUpLeft className="w-4 h-4 text-white shrink-0" />
+                  </a>
+
+                  {/* Button 2: Celebrations & Hall WhatsApp */}
+                  <a
+                    href={getWhatsAppUrl(
+                      WA_EVENTS,
+                      "مرحباً واحة فندر، أرغب في الاستفسار عن البوفيهات وقاعة الاحتفالات."
+                    )}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn-whatsapp group rounded-2xl p-3.5 flex items-center justify-between text-white"
+                  >
+                    <div className="flex items-center gap-3">
+                      <div className="w-10 h-10 rounded-xl bg-white/20 flex items-center justify-center shrink-0">
+                        <WhatsAppIcon className="w-6 h-6 text-white" />
+                      </div>
+                      <div className="text-right">
+                        <span className="block text-[11px] text-white font-bold">
+                          للبوفيهات والمناسبات
+                        </span>
+                        <span className="block text-sm sm:text-base font-extrabold text-white">
+                          الاحتفالات والقاعة
+                        </span>
+                        <span
+                          dir="ltr"
+                          className="block text-xs font-bold text-white mt-0.5"
+                        >
+                          +966 057 044 8580
+                        </span>
+                      </div>
+                    </div>
+                    <ArrowUpLeft className="w-4 h-4 text-white shrink-0" />
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            {/* Left Column: Direct Order & Booking Form (Saves to Google Sheets + Redirects to WhatsApp) */}
+            <div
+              id="booking-form"
+              className="lg:col-span-6 bg-gradient-to-b from-[#F4F1EA]/60 to-[#FAF8F4] p-6 sm:p-10 flex flex-col justify-center"
+            >
+              <div className="mb-6 space-y-2">
+                <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#1B9A4B]/15 text-[#1B9A4B] text-xs font-extrabold">
+                  <ClipboardList className="w-4 h-4" />
+                  <span>سجّل طلبك الآن • تحويل فوري للواتساب</span>
+                </div>
+                <h2 className="text-2xl sm:text-3xl font-extrabold text-[#2B3527]">
+                  سجّل بياناتك واختر الخدمة المطلوبة
+                </h2>
+                <p className="text-xs sm:text-sm text-[#4A5545] font-bold">
+                  اختر الخدمة وسجّل بياناتك ليتم حفظ طلبك وتحويلك مباشرة إلى
+                  الواتساب لإتمام الطلب.
+                </p>
+              </div>
+
+              {!isSubmitted ? (
+                <form onSubmit={handleFormSubmit} className="space-y-4">
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    {/* Customer Name */}
+                    <div className="space-y-1.5">
+                      <label className="block text-sm font-extrabold text-[#2B3527]">
+                        الاسم الكريم <span className="text-[#1B9A4B]">*</span>
+                      </label>
+                      <div className="relative">
+                        <User className="w-4 h-4 text-[#5C6B50] absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none" />
+                        <input
+                          type="text"
+                          required
+                          value={fullName}
+                          onChange={(e) => setFullName(e.target.value)}
+                          placeholder="أدخل اسمك الكامل"
+                          className="oasis-input w-full pr-11 pl-4 py-3.5 rounded-2xl text-sm font-bold bg-white"
+                        />
+                      </div>
+                    </div>
+
+                    {/* Phone Number */}
+                    <div className="space-y-1.5">
+                      <label className="block text-sm font-extrabold text-[#2B3527]">
+                        رقم الجوال <span className="text-[#1B9A4B]">*</span>
+                      </label>
+                      <div className="relative">
+                        <Phone className="w-4 h-4 text-[#5C6B50] absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none" />
+                        <input
+                          type="tel"
+                          required
+                          dir="ltr"
+                          value={phoneNumber}
+                          onChange={(e) => setPhoneNumber(e.target.value)}
+                          placeholder="05XXXXXXXX"
+                          className="oasis-input w-full pr-11 pl-4 py-3.5 rounded-2xl text-sm font-bold text-right bg-white"
+                        />
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* Service Dropdown List */}
+                  <div className="space-y-1.5">
+                    <label className="block text-sm font-extrabold text-[#2B3527]">
+                      اختر الخدمة المطلوبة من القائمة{" "}
+                      <span className="text-[#1B9A4B]">*</span>
+                    </label>
+                    <div className="relative">
+                      <ClipboardList className="w-4 h-4 text-[#5C6B50] absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none" />
+                      <select
+                        value={selectedService}
+                        onChange={(e) => setSelectedService(e.target.value)}
+                        className="oasis-input w-full pr-11 pl-4 py-3.5 rounded-2xl text-sm font-extrabold cursor-pointer bg-white"
+                      >
+                        {SERVICES.map((s, i) => (
+                          <option key={i} value={s.title}>
+                            {s.title}
+                          </option>
+                        ))}
+                      </select>
+                    </div>
+                  </div>
+
+                  {/* Optional Notes */}
+                  <div className="space-y-1.5">
+                    <label className="block text-sm font-extrabold text-[#2B3527]">
+                      تفاصيل إضافية (العدد أو الموعد - اختياري)
+                    </label>
+                    <div className="relative">
+                      <MessageSquareText className="w-4 h-4 text-[#5C6B50] absolute right-4 top-4 pointer-events-none" />
+                      <textarea
+                        rows={3}
+                        value={notes}
+                        onChange={(e) => setNotes(e.target.value)}
+                        placeholder="مثال: حجز لشخصين يوم الجمعة، أو بوفيه شركة لـ 25 شخص في رمضان..."
+                        className="oasis-input w-full pr-11 pl-4 py-3 rounded-2xl text-sm font-bold resize-none bg-white"
+                      />
+                    </div>
+                  </div>
+
+                  {/* Single Submit Button: Saves to Google Sheets then automatically redirects to WhatsApp */}
+                  <div className="pt-2">
+                    <button
+                      type="submit"
+                      disabled={isSubmitting}
+                      className="btn-whatsapp w-full py-4 px-6 rounded-2xl font-extrabold text-sm sm:text-base text-white flex items-center justify-center gap-2.5 disabled:opacity-60"
+                    >
+                      {isSubmitting ? (
+                        <>
+                          <Loader2 className="w-5 h-5 animate-spin text-white" />
+                          <span>جاري حفظ الطلب وتحويلك للواتساب...</span>
+                        </>
+                      ) : (
+                        <>
+                          <WhatsAppIcon className="w-5 h-5 text-white" />
+                          <span>تأكيد الطلب والمتابعة إلى الواتساب</span>
+                        </>
+                      )}
+                    </button>
+                  </div>
+                </form>
+              ) : (
+                <div className="py-8 px-4 text-center space-y-5 bg-white rounded-3xl border border-[#C8AA76]/30">
+                  <div className="w-16 h-16 rounded-full bg-[#1B9A4B]/15 text-[#1B9A4B] flex items-center justify-center mx-auto">
+                    <CheckCircle2 className="w-9 h-9" />
+                  </div>
+                  <div className="space-y-1.5">
+                    <h4 className="text-2xl font-extrabold text-[#2B3527]">
+                      تم تسجيل طلبك بنجاح، {fullName}!
+                    </h4>
+                    <p className="text-sm sm:text-base text-[#4A5545] font-bold">
+                      الخدمة المختارة:{" "}
+                      <span className="font-extrabold text-[#2B3527]">
+                        {selectedService}
+                      </span>
+                    </p>
+                  </div>
+
+                  <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-3">
+                    <a
+                      href={getWhatsAppUrl(
+                        getTargetPhoneForService(selectedService),
+                        `مرحباً واحة فندر، قمت بتسجيل طلبي في الموقع:\nالاسم: ${fullName}\nالجوال: ${phoneNumber}\nالخدمة: ${selectedService}\nالتفاصيل: ${
+                          notes || "لا يوجد"
+                        }`
+                      )}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn-whatsapp py-3.5 px-6 rounded-2xl font-extrabold text-sm text-white inline-flex items-center gap-2"
+                    >
+                      <WhatsAppIcon className="w-5 h-5 text-white" />
+                      <span>فتح محادثة الواتساب الآن</span>
+                    </a>
+
+                    <button
+                      onClick={() => {
+                        setIsSubmitted(false);
+                        setFullName("");
+                        setPhoneNumber("");
+                        setNotes("");
+                      }}
+                      className="py-3.5 px-5 rounded-2xl bg-[#EFECE4] hover:bg-[#E4DFD3] text-[#2B3527] font-extrabold text-xs sm:text-sm transition-colors"
+                    >
+                      تسجيل طلب جديد
+                    </button>
+                  </div>
+                </div>
+              )}
             </div>
           </div>
         </section>
 
-        {/* 3. SERENE SERVICES GRID (6 Services - Direct WhatsApp Conversion) */}
+        {/* 3. SERENE SERVICES GRID BELOW (6 Services - Direct WhatsApp Conversion) */}
         <section className="space-y-8">
           <div className="text-center max-w-xl mx-auto space-y-2">
             <span className="inline-block text-xs font-extrabold text-[#6D7C5F] bg-[#EAE6DC] px-3.5 py-1 rounded-full">
               خدمات الضيافة
             </span>
             <h2 className="text-2xl sm:text-3xl font-extrabold text-[#2B3527]">
-              اختر خدمتك واطلب مباشرة عبر الواتساب
+              خدمات مطعم واحة فندر
             </h2>
           </div>
 
@@ -419,198 +585,7 @@ export default function VenderOasisLanding() {
           </div>
         </section>
 
-        {/* 4. ELEGANT BOOKING & SERVICE SELECTION FORM (Connected to Google Sheets + Automatic WhatsApp Redirect) */}
-        <section
-          id="booking-form"
-          className="scroll-mt-24 rounded-[32px] bg-[#FAF8F4] border border-[#C8AA76]/45 shadow-[0_22px_55px_-18px_rgba(43,53,39,0.12)] overflow-hidden"
-        >
-          <div className="grid grid-cols-1 lg:grid-cols-12">
-            {/* Right Decorative & Info Panel */}
-            <div className="lg:col-span-5 bg-gradient-to-bl from-[#6E7E5F] to-[#4E5C41] text-white p-8 sm:p-10 flex flex-col justify-between space-y-6">
-              <div className="space-y-4">
-                <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/20 text-xs font-extrabold text-white">
-                  <ClipboardList className="w-4 h-4 text-white" />
-                  <span>تسجيل طلب أو حجز سريع</span>
-                </div>
-
-                <h3 className="text-2xl sm:text-3xl font-extrabold leading-snug text-white">
-                  سجّل بياناتك واختر الخدمة المطلوبة
-                </h3>
-
-                <p className="text-sm sm:text-base text-white leading-relaxed font-bold">
-                  اختر الخدمة التي ترغب بها من قائمة خدماتنا (إفطار صباحي، بوفيه
-                  وسحور رمضان، أو باقات الاحتفالات)، وسيتم حفظ طلبك فوراً والتواصل
-                  معك.
-                </p>
-              </div>
-
-              <div className="space-y-3 pt-4 border-t border-white/25 text-xs sm:text-sm">
-                <div className="flex items-center gap-2.5 text-white font-bold">
-                  <CheckCircle2 className="w-5 h-5 text-white shrink-0" />
-                  <span>تسجيل فوري ومباشر في جدول الطلبات (Google Sheets)</span>
-                </div>
-                <div className="flex items-center gap-2.5 text-white font-bold">
-                  <CheckCircle2 className="w-5 h-5 text-white shrink-0" />
-                  <span>إمكانية إرسال الطلب مباشرة إلى الواتساب بضغطة زر</span>
-                </div>
-              </div>
-            </div>
-
-            {/* Left Form Panel */}
-            <div className="lg:col-span-7 p-6 sm:p-10">
-              {!isSubmitted ? (
-                <form onSubmit={handleFormSubmit} className="space-y-5">
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
-                    {/* Customer Name */}
-                    <div className="space-y-2">
-                      <label className="block text-sm font-extrabold text-[#2B3527]">
-                        الاسم الكريم <span className="text-[#1B9A4B]">*</span>
-                      </label>
-                      <div className="relative">
-                        <User className="w-4 h-4 text-[#5C6B50] absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none" />
-                        <input
-                          type="text"
-                          required
-                          value={fullName}
-                          onChange={(e) => setFullName(e.target.value)}
-                          placeholder="أدخل اسمك الكامل"
-                          className="oasis-input w-full pr-11 pl-4 py-3.5 rounded-2xl text-sm font-bold"
-                        />
-                      </div>
-                    </div>
-
-                    {/* Phone Number */}
-                    <div className="space-y-2">
-                      <label className="block text-sm font-extrabold text-[#2B3527]">
-                        رقم الجوال <span className="text-[#1B9A4B]">*</span>
-                      </label>
-                      <div className="relative">
-                        <Phone className="w-4 h-4 text-[#5C6B50] absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none" />
-                        <input
-                          type="tel"
-                          required
-                          dir="ltr"
-                          value={phoneNumber}
-                          onChange={(e) => setPhoneNumber(e.target.value)}
-                          placeholder="05XXXXXXXX"
-                          className="oasis-input w-full pr-11 pl-4 py-3.5 rounded-2xl text-sm font-bold text-right"
-                        />
-                      </div>
-                    </div>
-                  </div>
-
-                  {/* Service Dropdown List */}
-                  <div className="space-y-2">
-                    <label className="block text-sm font-extrabold text-[#2B3527]">
-                      اختر الخدمة المطلوبة من القائمة{" "}
-                      <span className="text-[#1B9A4B]">*</span>
-                    </label>
-                    <div className="relative">
-                      <ClipboardList className="w-4 h-4 text-[#5C6B50] absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none" />
-                      <select
-                        value={selectedService}
-                        onChange={(e) => setSelectedService(e.target.value)}
-                        className="oasis-input w-full pr-11 pl-4 py-3.5 rounded-2xl text-sm font-extrabold cursor-pointer"
-                      >
-                        {SERVICES.map((s, i) => (
-                          <option key={i} value={s.title}>
-                            {s.title}
-                          </option>
-                        ))}
-                      </select>
-                    </div>
-                  </div>
-
-                  {/* Optional Notes */}
-                  <div className="space-y-2">
-                    <label className="block text-sm font-extrabold text-[#2B3527]">
-                      تفاصيل إضافية (العدد أو الموعد - اختياري)
-                    </label>
-                    <div className="relative">
-                      <MessageSquareText className="w-4 h-4 text-[#5C6B50] absolute right-4 top-4 pointer-events-none" />
-                      <textarea
-                        rows={3}
-                        value={notes}
-                        onChange={(e) => setNotes(e.target.value)}
-                        placeholder="مثال: حجز لشخصين يوم الجمعة، أو بوفيه شركة لـ 25 شخص في رمضان..."
-                        className="oasis-input w-full pr-11 pl-4 py-3 rounded-2xl text-sm font-bold resize-none"
-                      />
-                    </div>
-                  </div>
-
-                  {/* Single Submit Button: Saves to Google Sheets then automatically redirects to WhatsApp */}
-                  <div className="pt-2">
-                    <button
-                      type="submit"
-                      disabled={isSubmitting}
-                      className="btn-whatsapp w-full py-4 px-6 rounded-2xl font-extrabold text-sm sm:text-base text-white flex items-center justify-center gap-2.5 disabled:opacity-60"
-                    >
-                      {isSubmitting ? (
-                        <>
-                          <Loader2 className="w-5 h-5 animate-spin text-white" />
-                          <span>جاري حفظ الطلب وتحويلك للواتساب...</span>
-                        </>
-                      ) : (
-                        <>
-                          <WhatsAppIcon className="w-5 h-5 text-white" />
-                          <span>تأكيد الطلب والمتابعة إلى الواتساب</span>
-                        </>
-                      )}
-                    </button>
-                  </div>
-                </form>
-              ) : (
-                <div className="py-8 px-4 text-center space-y-5">
-                  <div className="w-16 h-16 rounded-full bg-[#1B9A4B]/15 text-[#1B9A4B] flex items-center justify-center mx-auto">
-                    <CheckCircle2 className="w-9 h-9" />
-                  </div>
-                  <div className="space-y-1.5">
-                    <h4 className="text-2xl font-extrabold text-[#2B3527]">
-                      تم تسجيل طلبك بنجاح، {fullName}!
-                    </h4>
-                    <p className="text-sm sm:text-base text-[#4A5545] font-bold">
-                      الخدمة المختارة:{" "}
-                      <span className="font-extrabold text-[#2B3527]">
-                        {selectedService}
-                      </span>
-                    </p>
-                  </div>
-
-                  <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-3">
-                    <a
-                      href={getWhatsAppUrl(
-                        getTargetPhoneForService(selectedService),
-                        `مرحباً واحة فندر، قمت بتسجيل طلبي في الموقع:\nالاسم: ${fullName}\nالجوال: ${phoneNumber}\nالخدمة: ${selectedService}\nالتفاصيل: ${
-                          notes || "لا يوجد"
-                        }`
-                      )}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="btn-whatsapp py-3.5 px-6 rounded-2xl font-extrabold text-sm text-white inline-flex items-center gap-2"
-                    >
-                      <WhatsAppIcon className="w-5 h-5 text-white" />
-                      <span>تأكيد الطلب عبر الواتساب الآن</span>
-                    </a>
-
-                    <button
-                      onClick={() => {
-                        setIsSubmitted(false);
-                        setFullName("");
-                        setPhoneNumber("");
-                        setNotes("");
-                      }}
-                      className="py-3.5 px-5 rounded-2xl bg-[#EFECE4] hover:bg-[#E4DFD3] text-[#2B3527] font-extrabold text-xs sm:text-sm transition-colors"
-                    >
-                      تسجيل طلب جديد
-                    </button>
-                  </div>
-                </div>
-              )}
-            </div>
-          </div>
-        </section>
-
-        {/* 5. CALM & CLEAR CONTACT SECTION */}
+        {/* 4. CALM & CLEAR CONTACT SECTION */}
         <section className="rounded-[28px] bg-[#6E7E5F] text-white p-6 sm:p-10 shadow-lg">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
             <div className="lg:col-span-4 space-y-2 text-right">
@@ -655,7 +630,7 @@ export default function VenderOasisLanding() {
                 </div>
               </a>
 
-              {/* Celebrations Contact Card (Same Unified WhatsApp Green & White Text) */}
+              {/* Celebrations Contact Card */}
               <a
                 href={getWhatsAppUrl(
                   WA_EVENTS,
@@ -688,7 +663,7 @@ export default function VenderOasisLanding() {
         </section>
       </main>
 
-      {/* 6. MINIMAL FOOTER */}
+      {/* 5. MINIMAL FOOTER */}
       <footer className="border-t border-[#7D8C6D]/15 bg-[#ECE8DF] py-6 px-4 sm:px-6">
         <div className="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 text-xs sm:text-sm text-[#3D4838]">
           <div className="flex items-center gap-2.5">
